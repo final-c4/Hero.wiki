@@ -7,21 +7,22 @@ HERO는 기업 내에 분산되어 있던 **근태 · 휴가 · 평가 · 결재
 ---
 
 ## 🔗 Quick Links
-- [프로젝트 소개](Project-Overview)
-- [주요 기능](Key-Features)
-- [기술 스택](Tech-Stack)
-- [시스템 아키텍처](System-Architecture)
-- [WBS](WBS)
-- [요구사항 명세서](Requirements)
-- [DDD](DDD)
-- [ERD](ERD)
-- [Wireframe](Wireframe)
-- [API 명세서](API-Spec)
-- [단위 테스트](Unit-Tests)
-- [UI/UX 테스트](UI-UX-Tests)
-- [CI/CD 계획서](CI-CD)
-- [프로젝트 회고](Retrospective)
-- [팀 소개](Team)
+- [프로젝트 소개](01-Project-Overview)
+- [주요 기능](02-Key-Features)
+- [기술 스택](03-Tech-Stack)
+- [시스템 아키텍처](04-System-Architecture)
+- [WBS](05-WBS)
+- [요구사항 명세서](06-Requirements)
+- [DDD](07-DDD)
+- [ERD](08-ERD)
+- [Wireframe](09-Wireframe)
+- [API 명세서](10-API-Spec)
+- [단위 테스트](11-Unit-Tests)
+- [UI/UX 테스트](12-UI-UX-Tests)
+- [CI/CD 계획서](13-CI-CD)
+- [프로젝트 회고](14-Retrospective)
+- [팀 소개](15-Team)
+
 
 ---
 
