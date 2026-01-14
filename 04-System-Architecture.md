@@ -1,6 +1,5 @@
 # 시스템 아키텍처
 <img width="2121" alt="KakaoTalk_Photo_2026-01-15-00-27-58-1" src="https://github.com/user-attachments/assets/2a132b6a-1ccf-42d2-aaca-b4f7dd99c28f" />
----
 
 ## 🧱 전체 아키텍처 개요 
 
