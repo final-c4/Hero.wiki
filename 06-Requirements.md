@@ -1,4 +1,6 @@
 # 요구사항 명세서
+[요구사항 명세서.html](https://github.com/user-attachments/files/24607035/default.html)
+
 
 HERO는 실제 기업 HR 시스템에서 발생하는 업무 흐름을 기반으로 요구사항을 정의하였습니다.
 
