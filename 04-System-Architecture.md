@@ -3,7 +3,7 @@
 
 ## 🧱 전체 아키텍처 개요 
 
-HERO는 **Frontend / Backend / Python Processing Server**로 역할을 명확히 분리한 구조입니다.
+HERO는 **Frontend / Backend / Python Processing Server**로 역할을 명확히 분리한 구조입니다. <br>
 각 영역은 독립적으로 배포·확장 가능하도록 설계되어 서비스 안정성과 운영 효율을 높였습니다.
 
 ---
